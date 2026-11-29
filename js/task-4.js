@@ -6,7 +6,7 @@ loginForm.addEventListener('submit', (event) => {
     const email = formData.get('email').trim();
     const password = formData.get('password').trim();
     if (email == '' || password == '') {
-        alert`All form fields must be filled in`;
+        alert(`All form fields must be filled in`);
         return;
     } else { 
         const data = { email, password };

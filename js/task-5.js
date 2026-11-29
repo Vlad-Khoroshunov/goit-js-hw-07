@@ -5,7 +5,7 @@ function getRandomHexColor() {
 }
 const changeColorBtn = document.querySelector('.change-color');
 const spanColor = document.querySelector('.color');
-changeColorBtn.addEventListener('click', ()) => {
+changeColorBtn.addEventListener('click', () => {
   const randomColor = getRandomHexColor();
   document.body.style.backgroundColor = randomColor;
   spanColor.textContent = randomColor;
